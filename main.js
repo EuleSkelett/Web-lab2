@@ -5,3 +5,7 @@ const grades = [
     { name: "Даша", score: 88 },
     { name: "Студент_X", score: 45 }
 ];
+
+const passScore = 60;
+
+module.exports = { grades, passScore };
